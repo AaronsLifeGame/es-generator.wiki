@@ -25,10 +25,7 @@
    - Adjust values such as starter torque, redline, etc.
    - Explanation below.
 
-6. **Advanced Settings Explanation**
-   - [See Here](https://github.com/AaronsLifeGame/es-generator/wiki/Instructions#v002)
-
-7. **Engine Generation**
+6. **Engine Generation**
    - The generated engine configuration file will be saved in the `engines` folder as a `.mr` file.
 
 **Advanced Settings Explanation**
