@@ -1,7 +1,7 @@
-# `0.0.2`
+# `v0.0.2`
  - i will update this when released
 
-# `0.0.1`
+# `v0.0.1`
 - start the 'engine.py' (es-generator/es-gen/engine.py).
 
 - Engine Name: Enter the name of your engine.
