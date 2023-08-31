@@ -5,3 +5,6 @@ Welcome to the es-generator wiki!
 
 ## Instructions
 - [Vist Here](https://github.com/AaronsLifeGame/es-generator/wiki/Instructions) or view the sidebar on the right.
+
+## Issues or Questions? 
+- Add me on Discord - AaronsLifeGame
