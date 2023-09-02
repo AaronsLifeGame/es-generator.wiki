@@ -1,4 +1,4 @@
-![es-gen-logo.png](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen.png?raw=true | width=200)
+![es-gen-logo.png](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen.png =250x250)
 Welcome to the es-generator wiki!
 
 ## Infomation
