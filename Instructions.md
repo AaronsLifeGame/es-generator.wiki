@@ -1,11 +1,9 @@
 # `v0.3.0` [W.I.P]
 Steps 1-6 Read `v0.2.2-v0.2.0`
 
-7. **Modify Transmisson** 
-   - 
+7. **Modify Transmisson**
 
 8. **Modify Vehicle**
-   -
 
 # `v0.2.2-v0.2.0`
 1. **Prerequisites:**
