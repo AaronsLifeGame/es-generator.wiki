@@ -1,4 +1,4 @@
-![es-gen-logo.png](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen.png =250x250)
+# <img src="https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen.png" width="100" height="100"> Engine Simulator: Generator
 Welcome to the es-generator wiki!
 
 ## Infomation
