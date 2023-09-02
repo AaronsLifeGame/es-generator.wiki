@@ -1,4 +1,13 @@
-# `v0.2.1-v0.2.0`
+# `v0.3.0` [W.I.P]
+Steps 1-6 Read `v0.2.2-v0.2.0`
+
+7. **Modify Transmisson** 
+   - 
+
+8. **Modify Vehicle**
+   -
+
+# `v0.2.2-v0.2.0`
 1. **Prerequisites:**
    - Ensure you have Python installed.
 
@@ -20,7 +29,7 @@
    - If you skip the order will be 1,2,3,4 and so on.
    - Other wise input the firing order for each cylinder (starting from 1).
 
-5. **Advanced Settings (Optional):**
+5. **Advanced Settings/Modify Engine (Optional):**
    - Choose if you want to configure advanced settings (you can skip spesific setting just by pressing enter, this will use the default value).
    - Adjust values such as starter torque, redline, etc.
    - Explanation below.
