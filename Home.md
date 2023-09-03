@@ -7,7 +7,7 @@ Welcome to the es-generator wiki!
 - Upcoming Engine Simulator: Generator for [ES by Ange](https://github.com/Engine-Simulator/engine-sim-community-edition).
 
 ![es-gen-v0.2.1.gif](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen-v0.2.1.gif)
-![es-gen-v0.2.1.gif](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen-v0.1.0.gif)
+![es-gen-v0.1.0gif](https://github.com/AaronsLifeGame/es-generator/blob/main/public/es-gen-v0.1.0.gif)
 ---
 
 ## Instructions
@@ -16,7 +16,7 @@ Welcome to the es-generator wiki!
 ## Releases
 `v1.0.0` - Gui (Coming soon). \
 
-`v0.3.0` - Upcoming, Added Transmission and Vehicle settings. \
+`v0.3.1` - Upcoming, Added Transmission and Vehicle settings. \
 
 `v0.2.2` - Advanced Settings & Firing order + Bug Fixes. [Download](https://github.com/AaronsLifeGame/es-generator/releases/download/v0.2.2/es-gen-v0.2.2.zip) \
 `v0.1.0` - Command line generator [Initial release]. [Download](https://github.com/AaronsLifeGame/es-generator/releases/download/v0.1.0/es-gen-v0.1.0.zip) \
